@@ -1,3 +1,5 @@
+> Imported copy of [balena-io/etcher](https://github.com/balena-io/etcher) by balena-io, kept for reference.
+
 # Etcher
 
 > Flash OS images to SD cards & USB drives, safely and easily.
